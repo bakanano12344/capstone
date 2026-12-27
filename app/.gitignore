@@ -1,0 +1,4 @@
+/build
+
+# API 키 (실키는 커밋 금지. assets/api_keys.properties.sample 만 커밋)
+/src/main/assets/api_keys.properties

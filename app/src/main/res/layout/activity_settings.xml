@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_settings"
+                app:tint="#2563EB" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="설정"
+                android:textStyle="bold"
+                android:textSize="30sp"
+                android:textColor="#111827" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <ImageView
+                android:id="@+id/closeButton"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_close"
+                app:tint="#9CA3AF" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="권한 설정"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="#2563EB" />
+
+        <TextView
+            android:id="@+id/notificationSetting"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:padding="22dp"
+            android:text="알림 권한 설정"
+            android:textSize="20sp"
+            android:textColor="#111827" />
+
+        <TextView
+            android:id="@+id/smsSetting"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:padding="22dp"
+            android:text="SMS 문자 권한 설정"
+            android:textSize="20sp"
+            android:textColor="#111827" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="데이터 관리"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="#2563EB" />
+
+        <TextView
+            android:id="@+id/resetQuizHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:padding="22dp"
+            android:text="퀴즈 이력 초기화"
+            android:textSize="20sp"
+            android:textColor="#111827" />
+
+        <TextView
+            android:id="@+id/resetDetectHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:padding="22dp"
+            android:text="탐지 이력 초기화"
+            android:textSize="20sp"
+            android:textColor="#111827" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="앱 정보"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="#2563EB" />
+
+        <TextView
+            android:id="@+id/appVersionText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_card"
+            android:padding="22dp"
+            android:text="앱 버전 1.0"
+            android:textSize="20sp"
+            android:textColor="#111827" />
+
+    </LinearLayout>
+</ScrollView>

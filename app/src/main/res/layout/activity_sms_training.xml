@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0FDF4">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:id="@+id/backText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="←  돌아가기"
+            android:textSize="18sp"
+            android:textColor="#000000" />
+
+        <!-- 상단 타이틀 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="34dp"
+            android:orientation="horizontal">
+
+            <!-- 메시지 아이콘 -->
+            <LinearLayout
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:gravity="center"
+                android:background="#DCFCE7">
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:src="@drawable/ic_message"
+                    app:tint="#16A34A"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="18dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="문자 사기 탐지"
+                    android:textStyle="bold"
+                    android:textSize="32sp"
+                    android:textColor="#020617" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="받은 문자를 입력하면 위험도를 분석해드립니다"
+                    android:textSize="17sp"
+                    android:textColor="#475569" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 입력 박스 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="34dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="문자 내용 입력"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:textColor="#020617" />
+
+            <EditText
+                android:id="@+id/smsInput"
+                android:layout_width="match_parent"
+                android:layout_height="170dp"
+                android:layout_marginTop="28dp"
+                android:background="@drawable/bg_input"
+                android:gravity="top"
+                android:hint="예: [CJ대한통운] 고객님의 택배가 배송 중입니다..."
+                android:padding="18dp"
+                android:textSize="18sp"
+                android:inputType="textMultiLine" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/countText"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="0 글자"
+                    android:textSize="16sp"
+                    android:textColor="#64748B" />
+
+                <Button
+                    android:id="@+id/resetButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="52dp"
+                    android:text="초기화"
+                    android:textSize="16sp" />
+
+                <Button
+                    android:id="@+id/analyzeButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="52dp"
+                    android:layout_marginStart="10dp"
+                    android:background="@drawable/bg_green_button"
+                    android:text="분석하기"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 결과 박스 -->
+        <LinearLayout
+            android:id="@+id/resultBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/resultTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textStyle="bold"
+                android:textSize="30sp"
+                android:textColor="#008C45" />
+
+            <TextView
+                android:id="@+id/resultContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text=""
+                android:textSize="17sp"
+                android:textColor="#064E3B"
+                android:lineSpacingExtra="5dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="24dp"
+                android:background="#E5E7EB" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="탐지된 위험 요소:"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#064E3B" />
+
+            <TextView
+                android:id="@+id/riskList"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text=""
+                android:textSize="17sp"
+                android:textColor="#064E3B"
+                android:lineSpacingExtra="5dp" />
+        </LinearLayout>
+
+        <!-- 안전 가이드 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_blue_card"
+            android:padding="20dp"
+            android:text="💡 안전한 대처법\n\n• 문자 속 링크는 클릭하지 마세요\n• 공식 앱 또는 고객센터로 직접 확인하세요\n• 개인정보와 금융정보는 절대 제공하지 마세요"
+            android:textSize="17sp"
+            android:textColor="#1D4ED8"
+            android:lineSpacingExtra="6dp" />
+
+    </LinearLayout>
+</ScrollView>

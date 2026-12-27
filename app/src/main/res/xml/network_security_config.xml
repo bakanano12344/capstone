@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  HTTP(평문) 통신 허용 설정.
+  안드로이드는 기본적으로 http:// 접속을 막기 때문에,
+  로컬 PC 서버(http://192.168.x.x:8000)에 접속하려면 이 설정이 필요하다.
+
+  배포(클라우드 + HTTPS) 단계에서는 이 파일을 빼고 https만 쓰는 게 안전하다.
+
+  위치: app/src/main/res/xml/network_security_config.xml
+-->
+<network-security-config>
+    <!-- 모든 평문 HTTP 허용 (개발/테스트용) -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
